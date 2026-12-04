@@ -1,8 +1,8 @@
 # The One-Sentence Office Joke-Off
 
 [![make.fun](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
-[![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/eint89/office-joke-off-entry/rank.svg)](https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
-[![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/eint89/office-joke-off-entry/reward.svg)](https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/Tienne0809/office-joke-off-entry/rank.svg)](https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/Tienne0809/office-joke-off-entry/reward.svg)](https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
 An entry for the [make.fun](https://make.fun/c/u-pucuys-the-one-sentence-office-joke-off-58c79c87) bounty "The One-Sentence Office Joke-Off": one original office-life joke in a single sentence, under 200 characters, written by a small deterministic program and put head to head against the other entries by an AI comedy-editor judge.
 
@@ -24,6 +24,10 @@ careful, constructive reply. The constraint then undercuts it — the
 answer box fits only three characters. The punchline spends those three
 characters not on a shortened suggestion but on the manager himself, so
 the form's tiny limit, not any list of complaints, delivers the verdict.
+
+The joke itself is stored as one fixed string literal returned by
+`officeJoke()` in `main.ts`; with no randomness and no input, the entry
+is fully deterministic.
 
 ## The joke
 
